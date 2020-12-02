@@ -1,4 +1,4 @@
-# Witaj na Stronie Pomocy DarkPVP v1.0
+# Witaj na Stronie Pomocy DarkPVP v1.1
 
 ***
 
